@@ -1,5 +1,5 @@
-// Type definitions for react-custom-scrollbars-2 4.0
-// Project: https://github.com/malte-wessel/react-custom-scrollbars-2
+// Type definitions for react-ultra-scrollbar 4.0
+// Project: https://github.com/malte-wessel/react-ultra-scrollbar
 // Definitions by:  David-LeBlanc-git <https://github.com/David-LeBlanc-git>
 //                  kittimiyo <https://github.com/kittimiyo>
 // Definitions: https://github.com/DefinitelyTyped/DefinitelyTyped

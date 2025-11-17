@@ -66,7 +66,7 @@ module.exports = {
     plugins: plugins,
     resolve: {
         alias: {
-            'react-custom-scrollbars-2': path.join(__dirname, '..', '..', 'src')
+            'react-ultra-scrollbar': path.join(__dirname, '..', '..', 'src')
         },
         extensions: ['', '.js']
     },
